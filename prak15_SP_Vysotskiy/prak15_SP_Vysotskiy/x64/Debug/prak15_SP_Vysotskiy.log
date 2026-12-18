@@ -1,0 +1,3 @@
+﻿  prak15_SP_Vysotskiy.cpp
+D:\Samara\systemno\prak15_SP_Vysotskiy\prak15_SP_Vysotskiy\prak15_SP_Vysotskiy.cpp(171,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  prak15_SP_Vysotskiy.vcxproj -> D:\Samara\systemno\prak15_SP_Vysotskiy\x64\Debug\prak15_SP_Vysotskiy.exe
